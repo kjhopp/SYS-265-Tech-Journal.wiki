@@ -33,7 +33,38 @@ access myROGroup "" any noauth exact all none none
 * `snmpwalk -Os -c SYS265 -v2c web01-katie system` will query web01 on nmon01
 
 # Install SNMP Service on AD01 and MGMT01
-*
+* on server manager, go to add roles and features wizard on ad01 and mgmt01
+* add SNMP service and SNMP tools
+
+* `Set-NetFirewallRule -DisplayGroup "Remote Event Log Management: -Enabled True` on mgmt01 
+* `snmpwalk -Os -c SYS265 -v2c ad01-katie system` on nmon01 will test if SNMP is working
+
+#SNMP Service Security Properties on AD01
+![](https://user-images.githubusercontent.com/70721251/107316822-73afaa00-6a67-11eb-9ff6-68bebb5e7bff.png)
+make sure to restart SNMP services
+
+#Difficulties:
+* make sure to restart services after any change -- ex: network or SNMP services
+* had issues with initial setup and I had mgmt01 set to get itself an IP and that was causing networking issues
+* I accidentally put snmpd.conf file in snmp.conf file and that caused an error
+
+#Further Learning/Research
+## Things that SNMP can do to manage a network:
+> * provide read/write abilities
+> * college information on the amount of bandwidth being used
+
+## Passive SNMP:
+* devices are able to send alerts to a monitoring station on the condition of errors
+
+## Management Information Base (MIB):
+* an MIB file is loaded onto the network manager, that compiling converts MIB from the raw ASCII and formats it into binary format that the manager can actually use
+
+# Resources:
+`[https://www.networkmanagementsoftware.com/snmp-tutorial/](https://www.networkmanagementsoftware.com/snmp-tutorial/)`
+
+
+
+
 
 
 
