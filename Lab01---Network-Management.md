@@ -18,6 +18,11 @@
 
 # Enable SNMP on fw01
 * on wks01 go to 10.0.5.2 web GUI and go under services -- SNMP
-* set system location, contact, and set the community string (I chose 'katiestring')
+* set system location, contact, and set the community string (I chose 'katiestring'), and bind interface to LAN
+* restart SNMP service at top of page
+
+# Install SNMPD (a SNMP Server) on web01
+* `sudo yum install net-snmp-tuls net-snmp`
+* 
 
 
