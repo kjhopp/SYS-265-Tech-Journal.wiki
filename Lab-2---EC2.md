@@ -22,5 +22,20 @@
 > `cd test-firewall/`
 > `echo "Testing EC2 Firewall" > index.html`
 > `python3 -m http.server 9000`
+* In instance details, go to security, then security group
+* Edit inbound rules
+* Add Inbound rule:
+> Custom TCP, Port Range 9000, 0.0.0.0/0 source, description "Testing the EC2 Firewall"
+* Save Rules
+* Go to website of public ipv4 DNS and add ":9000" at the end of it
 
+## Server 2019
+* Create a new instance that is Microsoft Windows Server 2019 Base with Containers and set up like you did the first instance
+* Make sure to make the security group the initial group launch-wizard 1
+* There will be a message about port 3389
+* Then once the instance is started all port 3389 to the security group with RDP type, port range 3389, source 0.0.0.0/0, and description "RDP Inbound"
+* Make sure to name the instances "rhl" and "windows server 2019" accordingly
+* To decrypt the administrator password -- select the windows server 2019, go to actions, security, get Windows password
+* Then follow the instructions and select the correct pem file and it will decrypt the password
+* To RDP use the public IP address of server 2019, Administrator as the username, and the password provided (I RDP'ed from my Windows laptop)
 
