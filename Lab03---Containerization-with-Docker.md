@@ -42,3 +42,27 @@ operating system: Ubuntu 20.04
 * Should get the following output:
 ![image](https://user-images.githubusercontent.com/56058382/109736727-cb3ac480-7b92-11eb-96ea-c1184dadec5e.png)
 
+# Install Docker-Compose
+* `sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`  --downloads the 1.27.4 release of docker compose
+* `sudo chmod +x /usr/local/bin/docker-compose` -- set the permissions to make sure the docker-compose command is able to be executed
+* `docker-compose --version` -- will verify that the installation was executed successfully
+
+# Docker Arch Linux Container
+
+The following commands will:
+* Print out the current version of Ubuntu on docker01.
+* Print out the current version of docker01's linux kernel.
+* Invoke a container of the stored Ubuntu image as well as an interactive bash command prompt.
+* Print out the kernel being used by the Ubuntu container.
+![image](https://user-images.githubusercontent.com/56058382/109737468-1e614700-7b94-11eb-8aab-75272b5f682f.png)
+
+# Docker Web Application and Docker Networking
+
+* docker run -d -P training/webapp python app.py
+* allow port 32768/tcp on firewall with the command: `sudo ufw allow 32768/tcp`
+* go to site: http://docker01-katie:port that is found under the command `docker ps`
+* `docker stop "name of port on docker ps"`
+
+# Dockerized Wordpress
+
+
