@@ -23,6 +23,7 @@ operating system: Ubuntu 20.04
 ## Add A and PTR records to DNS and disable remote root SSH
 
 # Installing Docker
+
 * `sudo apt update` -- update the existing list of packages
 * `sudo apt install apt-transport-https ca-certificates curl software-properties-common` -- prerequisite packages that will let apt use packages over HTTPS
 * `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -` -- add GPG key for the Docker repository onto our system
@@ -34,4 +35,10 @@ operating system: Ubuntu 20.04
 * log out and back in -- then type `su - ${USER}`
 * `id -nG` -- will confirm that the user is added to the docker group
 
+# Docker Hello-World
+
+* `docker pull busybox`
+* `docker run busybox`
+* Should get the following output:
+![image](https://user-images.githubusercontent.com/56058382/109736727-cb3ac480-7b92-11eb-96ea-c1184dadec5e.png)
 
