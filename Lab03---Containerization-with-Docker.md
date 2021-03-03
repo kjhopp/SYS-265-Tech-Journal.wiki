@@ -1,4 +1,5 @@
 # Configuration
+
 ## Information
 hostname: docker01-katie
 IP address: 10.0.5.2
@@ -22,3 +23,15 @@ operating system: Ubuntu 20.04
 ## Add A and PTR records to DNS and disable remote root SSH
 
 # Installing Docker
+* `sudo apt update` -- update the existing list of packages
+* `sudo apt install apt-transport-https ca-certificates curl software-properties-common` -- prerequisite packages that will let apt use packages over HTTPS
+* `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -` -- add GPG key for the Docker repository onto our system
+* `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"` -- add docker repository to the APT sources
+* `sudo apt update`
+* `sudo apt install docker-ce` -- install docker
+* `sudo systemctl status docker` -- check to see if it is running
+* `sudo usermod -aG docker ${USER}` -- add username to the docker group
+* log out and back in -- then type `su - ${USER}`
+* `id -nG` -- will confirm that the user is added to the docker group
+
+
