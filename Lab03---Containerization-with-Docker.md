@@ -65,4 +65,9 @@ The following commands will:
 
 # Dockerized Wordpress
 
-
+* create new directory for the project: `mkdir /my_wordpress`
+* then change into that new directory: `cd /my_wordpress`
+* create a docker-compose.yml file with the following inside: 
+![image](https://user-images.githubusercontent.com/56058382/109893409-9c3b5600-7c59-11eb-9c17-af9066588737.png)
+* run `docker-compose up -d`
+* go to HTTP://docker01-katie:8000
