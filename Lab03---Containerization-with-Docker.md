@@ -69,5 +69,6 @@ The following commands will:
 * then change into that new directory: `cd /my_wordpress`
 * create a docker-compose.yml file with the following inside: 
 ![image](https://user-images.githubusercontent.com/56058382/109893409-9c3b5600-7c59-11eb-9c17-af9066588737.png)
+* For the above I used SCP to put the file I copied into my home directory and then moved it to my /my_wordpress directory as docker-compose.yml
 * run `docker-compose up -d`
 * go to HTTP://docker01-katie:8000
