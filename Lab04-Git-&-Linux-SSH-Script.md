@@ -8,7 +8,6 @@
 * email: kathryn.hopkins@mymail.champlain.edu
 * SYS-265-Tech-Journal Repository
 
-
 # Git
 * make sure that git is installed on docker01-katie you can install with this command: `sudo apt install git`
 * how to pull down the private repo to docker01 (use the correct repo and email):
@@ -17,4 +16,7 @@
 * add and commit and push with the following commands:
 ![image](https://user-images.githubusercontent.com/56058382/110718691-8093fa80-81d9-11eb-9ed3-58bd7d6dd6ce.png)
 * once pushing the files should be in your github
-* delete the README.md
+* delete the README.md with the following commands 
+> `rm README.md`
+> `git checkout .`
+> `cat README.md`
