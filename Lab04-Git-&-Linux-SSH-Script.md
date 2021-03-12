@@ -27,3 +27,10 @@
 ![image](https://user-images.githubusercontent.com/56058382/110888153-9b3da080-82b9-11eb-9f49-9316b95052ef.png)
 * do the commands used above to add, commit, and push what you did to the github
 #Git pull
+* on docker01 -- need to update what was changed on mgmt01 with the following code:
+![image](https://user-images.githubusercontent.com/56058382/110888483-48b0b400-82ba-11eb-91c0-bcfc391da0ba.png)
+
+#
+# Part 2: Hardening SSH
+* on web01
+
