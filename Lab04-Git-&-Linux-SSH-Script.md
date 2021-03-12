@@ -19,4 +19,11 @@
 * delete the README.md with the following commands 
 > `rm README.md`
 > `git checkout .`
-> `cat README.md`
+
+# Git on Windows
+* install git on the mgmt01 machine
+* clone the repo used above on mgmt01 with the git code that was used earlier in the lab
+* create a mgmt01 directory that has a READ.me file
+![image](https://user-images.githubusercontent.com/56058382/110888153-9b3da080-82b9-11eb-9f49-9316b95052ef.png)
+* do the commands used above to add, commit, and push what you did to the github
+#Git pull
