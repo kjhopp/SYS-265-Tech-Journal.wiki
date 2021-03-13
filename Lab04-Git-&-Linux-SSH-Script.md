@@ -45,5 +45,8 @@
 # Hardening Script
 * on the docker01-katie pull from the repo in order for it to be updated with the following commands:
 ![image](https://user-images.githubusercontent.com/56058382/111013486-976b5600-836d-11eb-9a50-d0108266d3f8.png)
-* the following script will allow that a user that can only login via an RSA Private Key:
+* the following script will allow that a user that can only login via an RSA Private Key in the secure-ssh.sh file:
 ![image](https://user-images.githubusercontent.com/56058382/111013691-5e7fb100-836e-11eb-9c68-b446bfb90814.png)
+
+# Problems I had in the Lab and Solutions:
+* I had a little bit of a rough time with the syntax of the secure-ssh.ssh file, but after double-checking and troubleshooting I was able to fix the issue
