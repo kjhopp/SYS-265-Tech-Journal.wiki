@@ -32,5 +32,18 @@
 
 #
 # Part 2: Hardening SSH
-* on web01
+* on web01 install git with `sudo yum install git`
+* create file called secure-ssh.sh
+![image](https://user-images.githubusercontent.com/56058382/111012778-1d39d200-836b-11eb-950b-c8e999063a30.png)
 
+# RSA Keypair
+* create an RSA keypair web01 and make sure to not create a passphrase
+* last two lines of this code copy the public (not private) to my local repo
+![image](https://user-images.githubusercontent.com/56058382/111012855-799cf180-836b-11eb-9ec5-9a6450d1f91d.png)
+* add, commit and push the web01 modifications as listed above
+
+# Hardening Script
+* on the docker01-katie pull from the repo in order for it to be updated with the following commands:
+![image](https://user-images.githubusercontent.com/56058382/111013486-976b5600-836d-11eb-9a50-d0108266d3f8.png)
+* the following script will allow that a user that can only login via an RSA Private Key:
+![image](https://user-images.githubusercontent.com/56058382/111013691-5e7fb100-836e-11eb-9c68-b446bfb90814.png)
