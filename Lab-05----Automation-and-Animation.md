@@ -11,6 +11,18 @@
 *  On ansible1 and ansible2 -- sudo user -- deployer and make sure the passwords are the same
 
 ## Installing Ansible
+`sudo apt install ansible sshpass python3-paramiko`
+* create a /etc/sudoers.d/sys265 on ansible1-katie, anisble2-katie, and controller-katie with the following contents:
+![image](https://user-images.githubusercontent.com/56058382/111727307-08fd4580-8841-11eb-95fa-8cd2fb306910.png)
+* create a RSA keypair with a passphrase 
+`ssh-keygen -t rsa -C "sys265"`
+* copy the keys over to ansible1-katie and ansible2-katie:
+`ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@ansible[1 and then 2]-katie`
+* first ssh into ansible1-katie and then ansible2-katie with the password first
+* test passwordless login with `ssh ansible[1 and 2]-katie`
+
+## First Run
+* set up directory hierarchy and inventory file on controller-katie
 
 ##  Issues with the Lab
 * Typos in the yaml file got me this lab
