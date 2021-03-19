@@ -23,6 +23,15 @@
 
 ## First Run
 * set up directory hierarchy and inventory file on controller-katie
+`mkdir -p ansible/roles`
+`cd ansible/`
+`echo ansible1-katie >> inventory.txt`
+`echo ansible2-katie >> inventory.txt`
+`ansible all -m ping -i inventory.txt` this should output a success
+this is the executed command I chose:
+![image](https://user-images.githubusercontent.com/56058382/111728727-d99c0800-8843-11eb-8100-03efa805dd44.png)
+
+
 
 ##  Issues with the Lab
 * Typos in the yaml file got me this lab
