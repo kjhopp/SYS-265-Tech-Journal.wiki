@@ -30,3 +30,9 @@
 > **Domain Administrator Password**: normal sudo password
 
 * make sure to logout and back in again as the user katie.hopkins-adm@katie.local
+
+# Joining ansible2-katie to the Windows Domain
+* on ansible2-katei go to the file `/etc/sudoers.d/sys265` and add the following:
+
+![image](https://user-images.githubusercontent.com/56058382/112414880-38a4c580-8cf9-11eb-9616-8f4d0bc9e92c.png)
+
